@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 30px 20px;
+}
+
+.topo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.topo h1 {
+    font-size: 26px;
+    color: #222;
+}
+
+.topo p {
+    color: #777;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 0 auto 20px;
+    max-width: 550px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+    color: #444;
+    font-size: 15px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #555;
+    margin: 10px 0 3px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #4a90d9;
+    outline: none;
+}
+
+.lado {
+    display: flex;
+    gap: 12px;
+}
+
+.lado div {
+    flex: 1;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4a90d9;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #357abd;
+}
+
+.erro {
+    background: #fdd;
+    color: #900;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.ok {
+    background: #dfd;
+    color: #090;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.aluno {
+    background: #f5f8ff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.centro {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #4a90d9;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #357abd;
+}
